@@ -1,1 +1,0 @@
-> https://guides.rubyonrails.org/security.html
